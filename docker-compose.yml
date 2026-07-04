@@ -1,0 +1,17 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SITE_NAME: "TechSpace ID"
+        TAGLINE: "Platform belajar teknologi untuk generasi masa depan"
+        LAUNCH_DATE: "04 Juli 2026"
+        OWNER_NAME: "Muhammad Dias"
+        CONTACT_EMAIL: "muhammaddias@techspace.id"
+        RUNTIME_ENV_VALUE: "production"
+    image: muhammaddias:latest
+    container_name: soal-1c-web
+    ports:
+      - "8808:80"   # ganti angka kiri sesuai port yang dibagi ke kamu
+    restart: unless-stopped
